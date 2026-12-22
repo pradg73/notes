@@ -53,4 +53,10 @@ grokking the system design interview
 https://www.educative.io/courses/grokking-the-system-design-interview
 high scalability blog 
 ** books
+Books and guides
+
+ - Lazowska et al., Quantitative System Performance. It is free online. Chapters 1-5 cover the operational laws and bottleneck analysis, which is exactly the method above. Start here.
+ - Mor Harchol-Balter, Performance Modeling and Design of Computer Systems. Queueing theory with good intuition. Read Part I and the chapters on Little's law and M/M/1 and M/M/c queues.
+ - Brendan Gregg, Systems Performance (2nd ed.). It explains the USE method: check utilization, saturation and errors for each resource. Use it for the measuring side.
+ - Neil Gunther, Guerrilla Capacity Planning. It explains why adding threads or nodes stops helping.
 
